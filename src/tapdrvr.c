@@ -233,7 +233,7 @@ Arguments:
 
             osInfo.dwOSVersionInfoSize = sizeof(RTL_OSVERSIONINFOEXW);
             osInfo.dwMajorVersion = 6;
-            osInfo.dwMajorVersion = 2;
+            osInfo.dwMinorVersion = 2;
             conditionMask = 0;
             VER_SET_CONDITION(conditionMask, VER_MAJORVERSION, VER_GREATER_EQUAL);
             VER_SET_CONDITION(conditionMask, VER_MINORVERSION, VER_GREATER_EQUAL);
